@@ -28,7 +28,7 @@ def get_db():
         port=int(os.getenv("MYSQLPORT") or 3306)
     )
 
-cursor = mydb.cursor()
+#cursor = mydb.cursor()
 
 # ========== KONFIGURASI ==========
 BOT_TOKEN = '8484524906:AAEA4uS4Qw_p5UXpUpfLT58O6e5E3DfZ60g'
