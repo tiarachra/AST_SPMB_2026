@@ -31,7 +31,7 @@ def get_db():
 #cursor = mydb.cursor()
 
 # ========== KONFIGURASI ==========
-BOT_TOKEN = '8484524906:AAEA4uS4Qw_p5UXpUpfLT58O6e5E3DfZ60g'
+BOT_TOKEN = '8484524906:AAGD58H52TmzAkrl6RJ0shDuZQe3XGvvkMc'
 CHANNEL_ID = -1002605314830
 GROUP_LINK = 'https://t.me/+7gz99L6dz4czNmQ9'
 
