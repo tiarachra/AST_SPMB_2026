@@ -21,7 +21,7 @@ import time
 # ========== KONFIGURASI ==========
 BOT_TOKEN = '8484524906:AAEA4uS4Qw_p5UXpUpfLT58O6e5E3DfZ60g'
 CHANNEL_ID = -1002605314830
-GROUP_LINK = 't.me/SPMB2026AST'
+GROUP_LINK = 'https://t.me/+7gz99L6dz4czNmQ9'
 
 # Konfigurasi Database
 DB_CONFIG = {
@@ -91,12 +91,12 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"Hai ASTers! {user.full_name} 👋\n\n"
             "Selamat datang di AST | SPMB Banten 2026\n\n"
             "Silakan kirim bukti persyaratan kamu di sini untuk dapat join di Grup Telegram kami, yang berupa:\n"
-            "✅ Screenshot follow Instagram @anaksmatangerang\n"
+            "✅ Screenshot follow Instagram dan Tiktok @anaksmatangerang, @anaksma.jakarta, @anaksma.bandung, & @pelajarkalcer\n"
             "✅ Screenshot membagikan link postingan alur join grup Telegram SPMB ke:\n"
             "- 2 grup kelas atau 2 grup wali murid. Jika tidak ada grup boleh kirim JAPRI ke 6 orang di WA/IG\n"
-            "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB\n\n"
+            "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB Banten 2026\n\n"
             "Berikut adalah link postingan yang perlu kamu sebarkan, lau beri komentar disertakan mention 5 teman di kolom komentar (sesuai ketentuan di atas): https://www.instagram.com/p/DJ4FC7DSKm4/?igsh=MWduN2VmY3B2eGpvOA==\n\n"
-            "Kirimkan bukti dalam bentuk foto atau PDF di chat ini. Terima kasih 😊"
+            "Kirimkan bukti dalam bentuk foto (maksimal 10 foto) atau PDF di chat ini. Terima kasih 😊"
         )
 
         example_message = (
@@ -391,13 +391,13 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
                     user_info["chat_id"],
                     "Oops! Sepertinya persyaratan kamu belum lengkap.\n\n"
                     "Mohon pastikan kamu telah mengirim persyaratan dalam bentuk foto atau PDF, yang berupa:\n"
-                    "✅ Screenshot follow akun Instagram @anaksmatangerang\n"
-                    "✅ Screenshot membagikan link postingan alur join grup Telegram SPMB (lihat postingan yang dipin paling atas) ke:\n"
-                    "- 2 grup kelas atau 2 grup wali murid. Jika tidak ada grup boleh kirim JAPRI ke-6 orang di WA/IG\n"
-                    "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB (lihat di postingan yang dipin paling atas)\n\n"
+                    "✅ Screenshot follow Instagram dan Tiktok @anaksmatangerang, @anaksma.jakarta, @anaksma.bandung, & @pelajarkalcer\n"
+                    "✅ Screenshot membagikan link postingan alur join grup Telegram SPMB ke:\n"
+                    "- 2 grup kelas atau 2 grup wali murid. Jika tidak ada grup boleh kirim JAPRI ke 6 orang di WA/IG\n"
+                    "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB Banten 2026 (lihat di postingan yang dipin paling atas)\n\n"
                     "Silakan kirim ulang bukti kamu jika ada yang terlewat ya. Terima kasih 😊"
                 )
-            
+
             if query.message.caption is not None:
                 current = query.message.caption
                 current = '\n'.join([line for line in current.split('\n') if not line.startswith("Pesan:") and not line.startswith("Status:")])
