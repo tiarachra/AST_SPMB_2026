@@ -3,6 +3,7 @@
 This script is not licensed for reuse or distribution without permission.
 Enhanced for SPMB Banten 2026: MySQL, Admin Claim (Ambil Tugas), and Transparency.
 """
+import os
 import mysql.connector
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, InputMediaPhoto
 from telegram.ext import (
@@ -17,6 +18,16 @@ import asyncio
 from datetime import datetime
 import logging
 import time
+
+mydb = mysql.connector.connect(
+    host=os.getenv("MYSQLHOST"),
+    user=os.getenv("MYSQLUSER"),
+    password=os.getenv("MYSQLPASSWORD"),
+    database=os.getenv("MYSQLDATABASE"),
+    port=int(os.getenv("MYSQLPORT") or 3306) 
+)
+
+cursor = mydb.cursor()
 
 # ========== KONFIGURASI ==========
 BOT_TOKEN = '8484524906:AAEA4uS4Qw_p5UXpUpfLT58O6e5E3DfZ60g'
