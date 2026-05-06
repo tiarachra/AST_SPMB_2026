@@ -108,7 +108,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "✅ Screenshot membagikan link postingan alur join grup Telegram SPMB ke:\n"
             "- 2 grup kelas atau 2 grup wali murid. Jika tidak ada grup boleh kirim JAPRI ke 6 orang di WA/IG\n"
             "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB Banten 2026\n\n"
-            "Berikut adalah link postingan yang perlu kamu sebarkan, lau beri komentar disertakan mention 5 teman di kolom komentar (sesuai ketentuan di atas): link nanti di sini\n\n"
+            #"Berikut adalah link postingan yang perlu kamu sebarkan, lau beri komentar disertakan mention 5 teman di kolom komentar (sesuai ketentuan di atas): link nanti di sini\n\n"
             "Kirimkan bukti dalam bentuk foto (maksimal 10 foto) atau PDF di chat ini. Terima kasih 😊"
         )
 
