@@ -33,7 +33,7 @@ def get_db():
 # ========== KONFIGURASI ==========
 BOT_TOKEN = os.getenv("TOKEN") or "8484524906:AAGD58H52TmzAkrl6RJ0shDuZQe3XGvvkMc"
 CHANNEL_ID = -1002605314830
-GROUP_LINK = 'https://t.me/+DcWs4QwoK9gzY2U1'
+GROUP_LINK = 'https://t.me/+HTr0q0XqXOxlOTFl'
 
 # Konfigurasi Database
 DB_CONFIG = {
@@ -103,12 +103,10 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"Hai ASTers! {user.full_name} 👋\n\n"
             "Selamat datang di AST | SPMB Banten 2026\n\n"
             "Silakan kirim bukti persyaratan kamu di sini untuk dapat join di Grup Telegram kami, yang berupa:\n"
-            "✅ Screenshot follow Instagram dan Tiktok @anaksmatangerang\n"
-            "✅ Screenshot follow Instagram @anaksma.jakarta, @anaksma.bandung, & @pelajarkalcer\n"
+            "✅ Screenshot repost postingan ke Instagram Story\n"
             "✅ Screenshot membagikan link postingan alur join grup Telegram SPMB ke:\n"
-            "- 2 grup kelas atau 2 grup wali murid. Jika tidak ada grup boleh kirim JAPRI ke 6 orang di WA/IG\n"
             "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB Banten 2026\n\n"
-            #"Berikut adalah link postingan yang perlu kamu sebarkan, lau beri komentar disertakan mention 5 teman di kolom komentar (sesuai ketentuan di atas): link nanti di sini\n\n"
+            "Link postingan: https://www.instagram.com/p/DYEK3nyCWcz/?igsh=MXZ6dXVwb295MndodQ==\n\n"
             "Kirimkan bukti dalam bentuk foto (maksimal 10 foto) atau PDF di chat ini. Terima kasih 😊"
         )
 
@@ -404,11 +402,10 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
                     user_info["chat_id"],
                     "Oops! Sepertinya persyaratan kamu belum lengkap.\n\n"
                     "Mohon pastikan kamu telah mengirim persyaratan dalam bentuk foto atau PDF, yang berupa:\n"
-                    "✅ Screenshot follow Instagram dan Tiktok @anaksmatangerang\n"
-                    "✅ Screenshot follow Instagram @anaksma.jakarta, @anaksma.bandung, & @pelajarkalcer\n"
-                    "✅ Screenshot membagikan link postingan alur join grup Telegram SPMB ke:\n"
-                    "- 2 grup kelas atau 2 grup wali murid. Jika tidak ada grup boleh kirim JAPRI ke 6 orang di WA/IG\n"
-                    "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB Banten 2026 (lihat di postingan yang dipin paling atas)\n\n"
+                    "✅ Screenshot follow Instagram @anaksmatangerang\n"
+                    "✅ Screenshot repost postingan ke Instagram Story\n"
+                    "✅ Screenshot komentar yang berisi mention 5 teman di postingan alur join grup Telegram SPMB Banten 2026\n\n"
+                    "Link postingan: https://www.instagram.com/p/DYEK3nyCWcz/?igsh=MXZ6dXVwb295MndodQ==\n\n"
                     "Silakan kirim ulang bukti kamu jika ada yang terlewat ya. Terima kasih 😊"
                 )
 
