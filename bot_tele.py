@@ -33,7 +33,7 @@ def get_db():
 # ========== KONFIGURASI ==========
 BOT_TOKEN = os.getenv("TOKEN") or "8484524906:AAGD58H52TmzAkrl6RJ0shDuZQe3XGvvkMc"
 CHANNEL_ID = -1002605314830
-GROUP_LINK = 'https://t.me/+8pR4yeX_IMMyZTM1'
+GROUP_LINK = 'https://t.me/+EZOzkL8-A_Y0Yjg1'
 
 # Konfigurasi Database
 DB_CONFIG = {
