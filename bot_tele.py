@@ -22,27 +22,17 @@ import time
 
 def get_db():
     return mysql.connector.connect(
-        host=os.getenv("MYSQLHOST"),
-        user=os.getenv("MYSQLUSER"),
-        password=os.getenv("MYSQLPASSWORD"),
-        database=os.getenv("MYSQLDATABASE"),
-        port=int(os.getenv("MYSQLPORT") or 3306)
+        host=os.getenv("DB_HOST"),
+        user=os.getenv("DB_USER"),
+        password=os.getenv("DB_PASSWORD"),
+        database=os.getenv("DB_NAME"),
+        port=int(os.getenv("DB_PORT") or 3306)
     )
 
-#cursor = mydb.cursor()
-
 # ========== KONFIGURASI ==========
-BOT_TOKEN = os.getenv("TOKEN") or "8484524906:AAGD58H52TmzAkrl6RJ0shDuZQe3XGvvkMc"
+BOT_TOKEN = os.getenv("BOT_TOKEN") 
 CHANNEL_ID = -1002605314830
 GROUP_LINK = 'https://t.me/+LR28DxO9IJU2Y2Vl'
-
-# Konfigurasi Database
-DB_CONFIG = {
-    'host': 'localhost',
-    'user': 'root',
-    'password': '',
-    'database': 'spmb_banten'
-}
 
 # ========== SETUP LOGGING ==========
 logging.basicConfig(
@@ -56,9 +46,6 @@ user_data = {}
 message_to_user = {}
 admin_replies = {}
 pending_albums = {}
-
-def get_db():
-    return mysql.connector.connect(**DB_CONFIG)
 
 def save_to_mysql(user_id, username, full_name, msg_id, file_id=None):
     try:
