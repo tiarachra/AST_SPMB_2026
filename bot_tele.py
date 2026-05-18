@@ -463,7 +463,7 @@ def main():
     app.add_error_handler(error_handler)
 
     logger.info("Bot Berjalan...")
-    app.run_polling(allowed_updates=Update.ALL_TYPES)
+    app.run_polling(allowed_updates=Update.ALL_TYPES, read_timeout=30, connect_timeout=30)
 
 if __name__ == "__main__":
     main()
