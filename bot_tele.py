@@ -5,6 +5,7 @@ Enhanced for SPMB Banten 2026: MySQL, Admin Claim (Ambil Tugas), and Transparenc
 """
 import os
 import mysql.connector
+from telegram.request import HTTPXRequest
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, InputMediaPhoto
 from telegram.ext import (
     ApplicationBuilder,
@@ -445,7 +446,8 @@ async def error_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     logger.error(f"Error: {error}", exc_info=True)
 
 def main():
-    app = ApplicationBuilder().token(BOT_TOKEN).build()
+    request_config = HTTPXRequest(read_timeout=30, connect_timeout=30)
+    app = ApplicationBuilder().token(BOT_TOKEN).request(request_config).build()
 
     app.add_handler(CommandHandler("start", start))
     
@@ -463,7 +465,7 @@ def main():
     app.add_error_handler(error_handler)
 
     logger.info("Bot Berjalan...")
-    app.run_polling(allowed_updates=Update.ALL_TYPES, read_timeout=30, connect_timeout=30)
+    app.run_polling(allowed_updates=Update.ALL_TYPES)
 
 if __name__ == "__main__":
     main()
