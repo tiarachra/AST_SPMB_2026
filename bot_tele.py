@@ -21,15 +21,24 @@ import logging
 import time
 
 def get_db():
-    return mysql.connector.connect(
-        host=os.getenv("DB_HOST"),
-        user=os.getenv("DB_USER"),
-        password=os.getenv("DB_PASSWORD"),
-        database=os.getenv("DB_NAME"),
-        port=int(os.getenv("DB_PORT") or 3306),
-        ssl_ca="ca.pem",
-        ssl_verify_cert=False
-    )
+    try:
+        ssl_ca_path = "ca.pem"
+        if not os.path.exists(ssl_ca_path):
+            ssl_ca_path = "/etc/ssl/certs/ca-certificates.crt"
+        
+        conn = mysql.connector.connect(
+            host=os.getenv("DB_HOST"),
+            user=os.getenv("DB_USER"),
+            password=os.getenv("DB_PASSWORD"),
+            database=os.getenv("DB_NAME"),
+            port=int(os.getenv("DB_PORT") or 3306),
+            ssl_disabled=False,
+            ssl_ca=ssl_ca_path
+        )
+        return conn
+    except Exception as e:
+        logger.error(f"Database connection error: {e}")
+        raise
 
 # ========== KONFIGURASI ==========
 BOT_TOKEN = os.getenv("BOT_TOKEN") 
