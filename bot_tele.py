@@ -444,7 +444,7 @@ async def error_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     logger.error(f"Error: {error}", exc_info=True)
 
 def main():
-    request_config = HTTPXRequest(read_timeout=30, connect_timeout=30)
+    request_config = HTTPXRequest(read_timeout=60, connect_timeout=60)
     app = ApplicationBuilder().token(BOT_TOKEN).request(request_config).build()
 
     app.add_handler(CommandHandler("start", start))
